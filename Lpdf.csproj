@@ -12,7 +12,7 @@
          Source Link, on by default in the SDK, points it at the GitHub commit. No .snupkg. -->
     <DebugType>embedded</DebugType>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
-    <PackageId>Lpdfio.Lpdf</PackageId>
+    <PackageId>Lpdf</PackageId>
     <Version>0.0.0</Version>
     <Authors>lpdf.io</Authors>
     <Description>Lpdf C# SDK: render PDF documents from XML or from code. With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD.</Description>

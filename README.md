@@ -7,7 +7,7 @@ With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD.
 ## Installation
 
 ```bash
-dotnet add package Lpdfio.Lpdf
+dotnet add package Lpdf
 ```
 
 ## Usage
