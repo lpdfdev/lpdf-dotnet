@@ -99,12 +99,12 @@ public class StampTests
     }
 
     [Fact]
-    public void Without_a_license_key_each_stamped_page_gets_the_attribution_line_linked_to_lpdf_io()
+    public void Without_a_license_key_each_stamped_page_gets_the_attribution_line_linked_to_lpdf_dev()
     {
         var input = Pdf(1);
         using var engine = L.Engine();
         var output = engine.Stamp(input, [new StampAttr { Image = Png(10, 10), Page = "1", Anchor = "center", Width = "50pt", Height = "50pt" }]);
-        Assert.Contains("(https://lpdf.io)", Update(input, output));
+        Assert.Contains("(https://lpdf.dev)", Update(input, output));
     }
 
     [Fact]
