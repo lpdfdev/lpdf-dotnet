@@ -104,7 +104,7 @@ public class StampTests
         var input = Pdf(1);
         using var engine = L.Engine();
         var output = engine.Stamp(input, [new StampAttr { Image = Png(10, 10), Page = "1", Anchor = "center", Width = "50pt", Height = "50pt" }]);
-        Assert.Contains("(https://lpdf.io)", Update(input, output));
+        Assert.Contains("(https://lpdf.dev)", Update(input, output));
     }
 
     [Fact]

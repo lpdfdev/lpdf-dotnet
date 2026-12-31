@@ -98,19 +98,19 @@ public class SchemaTests
     [Fact]
     public void Link_and_span_carry_href()
     {
-        Assert.Equal("https://lpdf.io", L.Link(new LinkAttr { Href = "https://lpdf.io" }).Attrs["href"]);
-        Assert.Equal("https://lpdf.io", L.Span(new SpanAttr { Href = "https://lpdf.io" }, ["x"]).Attrs["href"]);
+        Assert.Equal("https://lpdf.dev", L.Link(new LinkAttr { Href = "https://lpdf.dev" }).Attrs["href"]);
+        Assert.Equal("https://lpdf.dev", L.Span(new SpanAttr { Href = "https://lpdf.dev" }, ["x"]).Attrs["href"]);
     }
 
     [Fact]
     public void Field_carries_its_type_and_name_as_attributes()
     {
-        var node = L.Field(new FieldAttr { Type = FieldType.Text, Name = "email", MaxLen = 40, ActionUrl = "https://lpdf.io" });
+        var node = L.Field(new FieldAttr { Type = FieldType.Text, Name = "email", MaxLen = 40, ActionUrl = "https://lpdf.dev" });
 
         Assert.Equal("text", node.Attrs["type"]);
         Assert.Equal("email", node.Attrs["name"]);
         Assert.Equal<object>(40, node.Attrs["max-len"]);
-        Assert.Equal("https://lpdf.io", node.Attrs["action-url"]);
+        Assert.Equal("https://lpdf.dev", node.Attrs["action-url"]);
     }
 
     [Fact]
@@ -378,7 +378,7 @@ public class SchemaTests
                     L.Column(new ColumnAttr { Gap = "12pt" }, [
                         L.Text(new TextAttr { Align = "right", Bold = true }, ["Title"]),
                         L.Text(null, ["Body ", L.Span(new SpanAttr { Bold = true }, ["bold"]), " text"]),
-                        L.Link(new LinkAttr { Href = "https://lpdf.io" }, [L.Text(null, ["link"])]),
+                        L.Link(new LinkAttr { Href = "https://lpdf.dev" }, [L.Text(null, ["link"])]),
                     ]),
                 ]),
                 L.Layer(new LayerAttr { Page = PageScope.Each }, [

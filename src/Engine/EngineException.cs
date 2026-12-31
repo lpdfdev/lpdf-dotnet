@@ -20,7 +20,7 @@ public sealed class EngineException : Exception
             _ => ("render", "the document"),
         };
         return $"The engine crashed during the {what}. This is a bug in Lpdf, or the {what} ran out of memory before " +
-            $"its cap stopped it: please report it with {files} at https://github.com/lpdfio/lpdf/issues.";
+            $"its cap stopped it: please report it with {files} at https://github.com/lpdfdev/lpdf/issues.";
     }
 
     /// <summary>An engine error with the message the engine gave.</summary>

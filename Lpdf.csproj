@@ -14,12 +14,12 @@
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
     <PackageId>Lpdf</PackageId>
     <Version>0.0.0</Version>
-    <Authors>lpdf.io</Authors>
+    <Authors>lpdf.dev</Authors>
     <Description>Lpdf C# SDK: render PDF documents from XML or from code. With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD.</Description>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
-    <PackageProjectUrl>https://lpdf.io</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/lpdfio/lpdf-dotnet</RepositoryUrl>
+    <PackageProjectUrl>https://lpdf.dev</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/lpdfdev/lpdf-dotnet</RepositoryUrl>
     <PackageTags>pdf;wasm;xml;document;factur-x;zugferd;lpdf</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
